@@ -1,0 +1,14 @@
+rconvcotm/src/buffer.v
+rconvcotm/src/remapunit.v
+rconvcotm/src/img_memory.v
+rconvcotm/src/clause_weight_loader.v
+rconvcotm/src/conv_units_column.v
+rconvcotm/src/tm_datapath.v
+rconvcotm/src/tm_controller.v
+rconvcotm/src/rconvcotm.v
+rconvcotm/src/pxpos_pyposs_vpatch_idx_calulator.v
+rconvcotm/src/xmatch_ymatch_unit.v
+rconvcotm/src/class_rule_extractor.v
+rconvcotm/src/convolution.v
+rconvcotm/src/class_sum_argmax.v
+rconvcotm/src/ahb_wrapper_rconvcotm.v
